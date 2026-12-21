@@ -10,31 +10,31 @@
 
 ## Esercizio 01 – Processo o thread?
 
-[Esercizio 1](src/javaThread/es1/README.md)
+### [Esercizio 1](es1/README.md)
 
 
 ## Esercizio 02 – Cinque download
 
-### [Readme Esercizio 2](src/javaThread/es2/README.md)
+### [Readme Esercizio 2](es2/README.md)
 
-### [Codice Esercizio 2](src/javaThread/es2/CinqueDownload.java)
+### [Codice Esercizio 2](es2/CinqueDownload.java)
 
 
 ## Esercizio 03 – Elenco dei thread
 
-### [Readme Esercizio 3](src/javaThread/es3/README.md)
+### [Readme Esercizio 3](es3/README.md)
 
-### [Codice Esercizio 3](src/javaThread/es3/ElencoThread.java)
+### [Codice Esercizio 3](es3/ElencoThread.java)
 
 ## Esercizio 07 – Saluti
 
-### [Readme Esercizio 7](src/javaThread/es7/README.md)
+### [Readme Esercizio 7](es7/README.md)
 
-### [Codice Esercizio 7](src/javaThread/es7/Saluti.java)
+### [Codice Esercizio 7](es7/Saluti.java)
 
 ## Esercizio 08 – Un sensore è già un dispositivo
 
-### [Readme Esercizio 8](src/javaThread/es8/README.md)
+### [Readme Esercizio 8](es8/README.md)
 
-### [Codice Esercizio 8](src/javaThread/es8/Sensore.java)
+### [Codice Esercizio 8](es8/Sensore.java)
 
